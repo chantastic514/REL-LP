@@ -256,7 +256,7 @@ dialog::backdrop { background: #1a0e24bd; }
 .price-pill:last-child { border-color: var(--orange); background: #fff1e9; }
 .table-scroll table { width: 100%; table-layout: fixed; min-width: 880px; }
 .table-scroll table th:first-child { width: 24%; }
-.table-scroll table thead th:not(:first-child) { width: 15.2%; }
+.table-scroll table thead th:not(:first-child) { width: 19%; }
 .table-scroll table thead th { vertical-align: middle; }
 .table-scroll .plan-price { display: none; }
 .enterprise-big { font-size: clamp(2.8rem, 5.6vw, 5rem) !important; max-width: 15ch; }
@@ -456,3 +456,7 @@ dialog::backdrop { background: #1a0e24bd; }
 
 /* v5.4.4: Never present a second price strip; the only numeric price is in the home hero. */
 .pricing-strip, .price-pill { display:none !important; }
+
+/* V5.4.5: 4-plan comparison and standalone online ordering */
+.compare-standalone { margin: 1.15rem 0 .3rem; font-weight: 600; }
+.compare-standalone a { color: var(--purple); text-underline-offset: 3px; }

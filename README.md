@@ -60,3 +60,13 @@ Dans `assets/site-config.js` :
 - Every FR/EN page now uses “Contactez-nous” / “Contact us” in the top-right navigation and at the bottom of both forms (including popup). Hero CTA labels remain specific to their services.
 - IMPORTANT: no lead receiver is configured. Pressing the contact form button COPIES the request; it does not send anything. The page explicitly says to complete submission using RestoEnLigne's official form. To enable genuine one-click submission, set leadEndpoint in assets/site-config.js to a functioning authorized HTTPS endpoint.
 - HTML CSS/JS assets use ?v=5.4.4 to reduce stale-cache issues.
+
+
+## V5.4.5 — comparateur
+
+- Quatre colonnes : Spotlight, Essentiel, Visibilité, Le Tout Garni / All Dressed.
+- Pages promotionnelles comprises dès Essentiel.
+- Commandes en ligne disponibles en solution autonome; intégrées au forfait Le Tout Garni / All Dressed.
+- Colonne Performance retirée, sans suppression de la micro-page Commandes en ligne.
+- Aucun prix affiché dans le comparateur. L’offre de départ à 29 $/mois demeure dans le hero.
+- Déploiement : téléverser le contenu des dossiers à la racine de la branche main du dépôt REL-LP.
