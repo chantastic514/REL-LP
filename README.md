@@ -34,3 +34,21 @@ Dans `assets/site-config.js` :
 - Client photography, logos and approved testimonial quotations remain labelled placeholders. Replace before final launch.
 - Spotlight image for Derik and creator-pilot image currently reference verified external HTTPS image URLs; check permission and hosting sustainability before production.
 - GitHub Pages: main branch, `/ (root)`; public French URL `https://chantastic514.github.io/REL-LP/fr/`.
+
+
+## V5.4.2 — mise en scène et SEO
+
+- Spotlight : visuel immersif pleine largeur, photo de Derik en arrière-plan et CTA sur panneau contrasté.
+- Restaurants : trois cartes de présentation éditoriales, avec emplacements explicites pour de vraies photos/logos/témoignages. Aucun témoignage fictif.
+- Six micro-pages FR/EN : grands titres, univers visuel propre à chaque service, trois bénéfices et blocs CTA harmonisés.
+- Balises `title`, `og:title` et H1 alignées avec l’intention exprimée dans le menu Produits & Services (formulation naturelle plutôt que répétition forcée).
+- Cache : liens CSS/JS versionnés `?v=5.4.2`.
+- Les emplacements photographiques doivent être remplacés par de vraies images autorisées avant publication définitive. Les formulaires nécessitent toujours une intégration de destination CRM.
+
+
+## V5.4.3 — UX / visual refresh
+- Removed all visible comparison prices; only the home hero mentions plans from $29/month.
+- Product pages FR/EN share an additional SaaS-style illustrated mockup section; these are deliberately labeled illustrative placeholders, not real screenshots.
+- Updated service images/placeholders, responsive sections and cache-busting version strings.
+- Important: for true form submission, configure `window.REL_SITE.leadEndpoint` in `assets/site-config.js` with an HTTPS endpoint owned by RestoEnLigne. Until configured, the button honestly reads Prepare my request / Préparer ma demande and copies the request instead of claiming it was sent. Likewise configure `bookingUrl` or `bookingEmbedUrl` to enable real call booking.
+- Do not publish testimonial quotes or customer logos without approval.
