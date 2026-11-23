@@ -89,3 +89,17 @@ Moved the starting-price reference into the hero subtitle on FR/EN homepages; re
 - Hero EN : « You run your restaurant. We help it grow. » ; équivalent anglais du sous-titre.
 - Mention « À partir de 29 $/mois » conservée à la fin du sous-titre uniquement.
 - CTA « Contactez-nous / Contact us » inchangé ; libellé supérieur modifié pour supprimer la répétition avec la section historique.
+
+
+## V5.4.9 — creator image and standalone ordering
+- Hero image on food creator micro-pages FR and EN uses the official pilot visual `https://restoenligne.com/content/images/pilot/creator-hero.jpg` (already present in V5.4.8). Remote hosting and use authorization should be checked before public launch.
+- Added a new distinctive visual section on ordering pages FR and EN: already have a website? Keep it and add a link to an independent ordering page. Includes a clearly marked image placeholder; replace it with an approved product screenshot.
+- Products & Services navigation stays intentionally concise (service names only) and details live on the corresponding micro-pages; no extra redundant product cards were added to the homepage.
+- Québec business section updated to 'Créé par des restaurateurs, pour les restaurateurs.' with matching English copy.
+- All other sections and the unconfigured CRM/booking integrations remain unchanged.
+
+
+## V5.4.10 — Creator hero image
+- Photo créateurs fournie : `assets/creator-hero.jpg` (copie locale, plus de dépendance à l’URL externe).
+- Les pages `fr/influenceurs-food-restaurant/` et `en/restaurant-food-creators/` utilisent `../../assets/creator-hero.jpg`.
+- Téléverser le contenu du ZIP à la racine de `REL-LP` sur `main`.
