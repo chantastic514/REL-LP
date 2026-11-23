@@ -52,3 +52,11 @@ Dans `assets/site-config.js` :
 - Updated service images/placeholders, responsive sections and cache-busting version strings.
 - Important: for true form submission, configure `window.REL_SITE.leadEndpoint` in `assets/site-config.js` with an HTTPS endpoint owned by RestoEnLigne. Until configured, the button honestly reads Prepare my request / Préparer ma demande and copies the request instead of claiming it was sent. Likewise configure `bookingUrl` or `bookingEmbedUrl` to enable real call booking.
 - Do not publish testimonial quotes or customer logos without approval.
+
+
+## V5.4.4 — Price-free plan comparison and CTA consistency
+- All displayed prices removed from plan/comparison sections; only the main hero retains “29 $/mois” / “$29/month”. Spotlight still described as free.
+- Removed numeric fee percentages from visible pages, including FR/EN micro-page FAQ and structured FAQ data. General language still notes possible service and setup fees. Detailed terms must be disclosed before any purchase or agreement.
+- Every FR/EN page now uses “Contactez-nous” / “Contact us” in the top-right navigation and at the bottom of both forms (including popup). Hero CTA labels remain specific to their services.
+- IMPORTANT: no lead receiver is configured. Pressing the contact form button COPIES the request; it does not send anything. The page explicitly says to complete submission using RestoEnLigne's official form. To enable genuine one-click submission, set leadEndpoint in assets/site-config.js to a functioning authorized HTTPS endpoint.
+- HTML CSS/JS assets use ?v=5.4.4 to reduce stale-cache issues.

@@ -453,3 +453,6 @@ dialog::backdrop { background: #1a0e24bd; }
 @media (max-width:900px){.product-showcase-grid{grid-template-columns:1fr}.product-showcase-copy h2{max-width:22ch}.product-preview-wrap{max-width:690px;width:100%;margin-inline:auto}}
 @media (max-width:580px){.product-preview-wrap{padding:.3rem}.product-preview-wrap:before{inset:2rem 0 0 1.5rem}.product-preview{transform:none}.mock-browser-top{padding:.7rem}.mock-visual{height:170px}.product-showcase-copy .btn{width:100%}.product-showcase-points{gap:.4rem}.product-showcase-points span{font-size:.73rem}.micro-product-showcase{padding:3.5rem 0}}
 @media (prefers-reduced-motion:reduce){.micro-benefits-editorial .micro-benefit{transition:none}}
+
+/* v5.4.4: Never present a second price strip; the only numeric price is in the home hero. */
+.pricing-strip, .price-pill { display:none !important; }
