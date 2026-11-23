@@ -81,3 +81,11 @@ Moved the starting-price reference into the hero subtitle on FR/EN homepages; re
 - Hero subtitles state the website/visibility/job-posting services and preserve starting monthly price.
 - Hero primary CTA standardized to Contactez-nous / Contact us.
 - Removed redundant origin subtitle below the Québec restaurateur-led positioning.
+
+
+## V5.4.8 — hero marketing
+
+- Hero FR : « Vous gérez votre restaurant. On vous aide à le faire grandir. » ; sous-titre axé sur visibilité, recrutement, création de site et ventes en ligne.
+- Hero EN : « You run your restaurant. We help it grow. » ; équivalent anglais du sous-titre.
+- Mention « À partir de 29 $/mois » conservée à la fin du sous-titre uniquement.
+- CTA « Contactez-nous / Contact us » inchangé ; libellé supérieur modifié pour supprimer la répétition avec la section historique.
