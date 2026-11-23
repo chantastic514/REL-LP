@@ -70,3 +70,14 @@ Dans `assets/site-config.js` :
 - Colonne Performance retirée, sans suppression de la micro-page Commandes en ligne.
 - Aucun prix affiché dans le comparateur. L’offre de départ à 29 $/mois demeure dans le hero.
 - Déploiement : téléverser le contenu des dossiers à la racine de la branche main du dépôt REL-LP.
+
+
+## V5.4.6 — Hero price positioning
+Moved the starting-price reference into the hero subtitle on FR/EN homepages; removed the separate price label beneath the hero actions.
+
+
+## V5.4.7 — Hero clarification
+- FR/EN home hero headlines now explain concrete results: guests, hiring and online orders.
+- Hero subtitles state the website/visibility/job-posting services and preserve starting monthly price.
+- Hero primary CTA standardized to Contactez-nous / Contact us.
+- Removed redundant origin subtitle below the Québec restaurateur-led positioning.
