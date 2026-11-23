@@ -21,3 +21,16 @@ Dans `assets/site-config.js` :
 - Faites valider les parcours de réservation et d’envoi avec les intégrations réelles. Les exemples de fiche, de site et d’emploi ouvrent des pages publiques. Vérifiez périodiquement que l’offre d’emploi est encore disponible.
 - Gardez `noindex` pour la révision. Au lancement, retirez les directives `noindex` et renseignez les URL absolues définitives des balises `canonical` et `hreflang` pour chaque page.
 - Pour GitHub Pages, copiez `index.html`, `assets/`, `fr/` et `en/` à la racine de la source de publication. L’archive n’inclut aucun état de dépôt ni identifiant de déploiement.
+
+
+## Version 5.4 (22 November 2026)
+
+- Homepage rewritten (Québec positioning, Spotlight story, three benefits, visual client references, multi-site headline).
+- Shared six-service micro-page template in FR and EN, each with three customer benefits; distinctive image placeholders except creator pilot image.
+- Pricing table headings are now price-free; separate pricing strip retained. Rates are indicative and should be approved by REL.
+- Brand palette from official outline: violet `#652D90`, orange `#F05A28`; licensed Sofia Pro Soft is not bundled.
+- Popup and visible contact forms now collect first name, last name, restaurant name, location, phone, email and objective.
+- IMPORTANT: `assets/site-config.js` still has blank `leadEndpoint`, `bookingUrl` and `bookingEmbedUrl`. Until configured, the form COPIES a request rather than sending it; the calendar shows a fallback. Do not claim live submissions or appointment booking.
+- Client photography, logos and approved testimonial quotations remain labelled placeholders. Replace before final launch.
+- Spotlight image for Derik and creator-pilot image currently reference verified external HTTPS image URLs; check permission and hosting sustainability before production.
+- GitHub Pages: main branch, `/ (root)`; public French URL `https://chantastic514.github.io/REL-LP/fr/`.
