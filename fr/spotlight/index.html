@@ -11,6 +11,46 @@
   <link rel="stylesheet" href="../../assets/spotlight-page/spotlight.css?v=5">
   <script defer src="../../assets/spotlight-page/site.js?v=5.5.0"></script>
   <script defer src="../../assets/spotlight-page/spotlight.js?v=2"></script>
+  <style>
+    .spotlight-dialog {
+      width: min(42rem, calc(100% - 2rem));
+      max-height: calc(100dvh - 2rem);
+      padding: 0;
+      border: 0;
+      border-radius: 18px;
+      color: var(--ink);
+      background: #fff;
+      box-shadow: 0 20px 64px #1c10254d;
+    }
+    .spotlight-dialog::backdrop { background: #211228b8; }
+    body:has(.spotlight-dialog[open]) { overflow: hidden; }
+    .spotlight-dialog .spot-dialog-close {
+      display: grid;
+      place-items: center;
+      position: absolute;
+      top: .75rem;
+      right: .75rem;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      color: var(--purple-dark);
+      font: 1.5rem/1 system-ui, sans-serif;
+      cursor: pointer;
+    }
+    .spotlight-dialog .spot-participation {
+      padding: clamp(1rem, 4vw, 1.85rem);
+      color: var(--ink);
+      background: #fff;
+    }
+    .spotlight-dialog .spot-form-layout { width: 100%; display: block; }
+    .spotlight-dialog .spot-form-copy { padding: 0 2.5rem 0 0; }
+    .spotlight-page .spotlight-dialog h2 { font-size: clamp(1.8rem, 5.5vw, 2.65rem); }
+    .spotlight-dialog .spot-form-copy > p { color: var(--spot-muted); max-width: none; }
+    .spotlight-dialog .spot-form-copy .spot-free { display: none; }
+    .spotlight-dialog .spot-form { padding: 0; }
+  </style>
 </head>
 <body class="spotlight-page">
 <a class="skip" href="#main">Aller au contenu</a>
@@ -32,7 +72,7 @@
 </nav>
     <div class="nav-right">
       <a class="lang" href="../../en/spotlight/" hreflang="en-CA" lang="en">EN</a>
-      <a class="btn orange nav-cta" href="#participer">Je veux mon portrait</a>
+      <a class="btn orange nav-cta" href="#participer">Je participe !</a>
       <button aria-controls="navigation" aria-expanded="false" aria-label="Menu" class="menu-button" type="button">☰</button>
     </div>
   </div>
@@ -43,11 +83,12 @@
     <img class="spot-hero-image" src="../../assets/spotlight-page/spotlight-chef-recadrage.webp" alt="" fetchpriority="high">
     <div class="container spot-hero-inner">
       <div class="spot-hero-copy">
-        <p class="eyebrow">Spotlight · Portraits de Restaurateurs</p>
-        <h1 id="spot-title">Racontez votre resto. On écrit le portrait.</h1>
-        <p class="spot-offer">Un portrait <strong class="spot-offer-accent">gratuit et sans engagement</strong>.</p>
-        <p>Dites-nous qui vous êtes, ce qui vous passionne et ce que vous voulez faire découvrir. On rédige votre portrait et on le publie sur la fiche de votre resto, devant la communauté RestoEnLigne. Des restaurateurs au service des restaurateurs.</p>
-        <a class="btn orange" href="#participer">Je veux mon portrait</a>
+        <p class="eyebrow">SPOTLIGHT · PORTRAITS DE RESTAURATEURS</p>
+        <h1 id="spot-title">Donnez un visage à votre resto.</h1>
+        <p class="spot-offer">Votre portrait, <strong class="spot-offer-accent">gratuit et sans engagement</strong>.</p>
+        <p>Une fiche dit où vous trouver. Un portrait dit qui vous êtes. En entrevue, parlez-nous de vos débuts, de ce qui vous passionne et des défis que vous avez relevés. On écrit votre portrait et on le publie sur votre fiche RestoEnLigne.com, pour que les gens découvrent les personnes derrière l'adresse.</p>
+        <p>Derrière chaque bonne adresse, il y a des gens. On a hâte de vous connaître.</p>
+        <a class="btn orange" href="#participer">Je participe !</a>
       </div>
     </div>
   </section>
@@ -120,7 +161,7 @@
       </ol>
       <div class="spot-section-action">
         <p>Prêt à raconter votre resto? C’est gratuit et sans engagement.</p>
-        <a class="btn orange" href="#participer">Je veux mon portrait</a>
+        <a class="btn orange" href="#participer">Je participe !</a>
       </div>
     </div>
   </section>
@@ -131,14 +172,14 @@
       <div class="faq-list">
         <details><summary>C’est vraiment gratuit?</summary><p>Oui. Gratuit et sans engagement.</p></details>
       </div>
-      <div class="spot-section-action spot-faq-action"><a class="btn orange" href="#participer">Je veux mon portrait</a></div>
+      <div class="spot-section-action spot-faq-action"><a class="btn orange" href="#participer">Je participe !</a></div>
     </div>
   </section>
 
   <section class="section spot-participation" id="participer" aria-labelledby="participation-title">
     <div class="container spot-form-layout">
       <div class="spot-form-copy">
-        <h2 id="participation-title">Parlez-nous de votre resto.</h2>
+        <h2 id="participation-title">Racontez-nous votre histoire</h2>
         <p>Laissez-nous vos coordonnées. On vous contactera pour découvrir votre parcours et préparer le portrait qui sera ajouté à la fiche de votre restaurant sur RestoEnLigne.com.</p>
         <p class="spot-free">Portrait <strong class="spot-offer-accent">gratuit et sans engagement</strong>.<br><small>Aucun abonnement requis.</small></p>
       </div>
@@ -158,12 +199,15 @@
           <input name="consentement" type="checkbox" required>
           <span>J’accepte que RestoEnLigne.com utilise mes renseignements pour me contacter au sujet de mon portrait Spotlight. <a href="https://restoenligne.com/privacyandlegal">Politique de confidentialité</a></span>
         </label>
-        <button class="btn orange" type="button" id="spotlight-submit">Je veux mon portrait</button>
+        <button class="btn orange" type="button" id="spotlight-submit">Je participe !</button>
         <p id="spot-preview-note" class="spot-preview-note">Formulaire de démonstration · Aucun envoi</p>
         <p class="spot-preview-status" role="status" hidden></p>
       </form>
     </div>
   </section>
+  <dialog id="spotlight-dialog" class="spotlight-dialog" aria-labelledby="participation-title">
+    <button type="button" class="spot-dialog-close" aria-label="Fermer" autofocus>×</button>
+  </dialog>
 </main>
 <footer class="spot-footer">
   <div class="container">
@@ -171,5 +215,31 @@
     <a href="https://restoenligne.com/privacyandlegal">Politique de confidentialité</a>
   </div>
 </footer>
+<script>
+  (() => {
+    const dialog = document.querySelector('#spotlight-dialog');
+    const section = document.querySelector('.spot-participation');
+    if (typeof dialog.showModal !== 'function') return;
+
+    dialog.append(section);
+    const target = '#' + section.id;
+    for (const link of document.querySelectorAll('a[href="' + target + '"]')) {
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.setAttribute('aria-controls', dialog.id);
+      link.addEventListener('click', event => {
+        if (event.button || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+        event.preventDefault();
+        dialog.showModal();
+      });
+    }
+
+    dialog.querySelector('.spot-dialog-close').addEventListener('click', () => dialog.close());
+    const openFromHash = () => {
+      if (location.hash === target && !dialog.open) dialog.showModal();
+    };
+    openFromHash();
+    window.addEventListener('hashchange', openFromHash);
+  })();
+</script>
 </body>
 </html>
