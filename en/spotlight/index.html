@@ -12,14 +12,14 @@
   <script defer src="../../assets/spotlight-page/site.js?v=5.5.0"></script>
   <script defer src="../../assets/spotlight-page/spotlight.js?v=2"></script>
   <style>
-    .spot-hero .spot-offer-accent { font-size: inherit; }
     .service-nav .spotlight-menu-link {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: .35rem .55rem;
     }
-    .spotlight-menu-badge {
+    .spotlight-menu-badge,
+    .spot-offer-badge {
       padding: .15rem .48rem;
       border-radius: 999px;
       background: #f1e6f7;
@@ -29,6 +29,16 @@
       line-height: 1.35;
     }
     .spot-hero h1 { text-wrap: balance; }
+    .spot-hero .spot-offer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .5rem .65rem;
+    }
+    .spot-hero .spot-offer-badge {
+      padding: .25rem .62rem;
+      font-size: .86rem;
+    }
     .spot-hero-title-accent {
       display: block;
       text-wrap: balance;
@@ -134,7 +144,10 @@
           A listing tells diners where you are.
           <span class="spot-hero-title-accent">Your story draws them in from near and far.</span>
         </h1>
-        <p class="spot-offer">Get your restaurant featured for <strong class="spot-offer-accent">free, with no commitment.</strong></p>
+        <p class="spot-offer">
+          <span>Get your restaurant featured</span>
+          <span class="spot-offer-badge">Free, with no commitment</span>
+        </p>
         <a class="btn orange" href="#participate">I want in</a>
       </div>
     </div>
