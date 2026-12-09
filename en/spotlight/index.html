@@ -12,6 +12,38 @@
   <script defer src="../../assets/spotlight-page/site.js?v=5.5.0"></script>
   <script defer src="../../assets/spotlight-page/spotlight.js?v=2"></script>
   <style>
+    .service-nav .spotlight-menu-link {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .35rem .55rem;
+    }
+    .spotlight-menu-badge {
+      padding: .15rem .48rem;
+      border-radius: 999px;
+      background: #f1e6f7;
+      color: #50216f;
+      font-size: .75rem;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+    .spot-hero h1 { text-wrap: balance; }
+    .spot-hero-title-accent {
+      display: block;
+      text-wrap: balance;
+      color: #ffad8d;
+    }
+    @media (max-width: 840px) {
+      .spot-hero-image { height: clamp(145px, 42vw, 220px); }
+      .spot-hero-inner { padding-block: 1.5rem 2rem; }
+      .spot-hero .eyebrow { margin-bottom: .85rem; }
+      .spot-hero h1 {
+        font-size: clamp(2rem, 8vw, 3.1rem);
+        line-height: 1.05;
+        margin-bottom: 1rem;
+      }
+    }
+
     .spotlight-dialog {
       width: min(42rem, calc(100% - 2rem));
       max-height: calc(100dvh - 2rem);
@@ -70,9 +102,10 @@
   <div class="nav container">
     <a class="spot-brand" href="../"><img src="../../assets/spotlight-page/rel-brand.svg" alt="RestoEnLigne.com" width="239" height="33"></a>
     <nav aria-label="Main navigation" class="links" id="navigation">
-<a class="spotlight-nav-link" href="./" aria-current="page">Restaurant stories</a>
 <a href="../#about">About us</a>
-<details class="service-nav"><summary>Products and services</summary><ul><li><a href="../restaurant-website/">Create a website</a></li>
+<details class="service-nav"><summary>Products &amp; Services</summary><ul>
+<li><a class="spotlight-menu-link" href="./" aria-current="page"><span>Get featured</span> <span class="spotlight-menu-badge">Free</span></a></li>
+<li><a href="../restaurant-website/">Create a website</a></li>
 <li><a href="../restaurant-job-postings/">Post restaurant jobs</a></li>
 <li><a href="../list-my-restaurant/">Improve online visibility</a></li>
 <li><a href="../restaurant-online-ordering/">Enable online ordering</a></li>
@@ -95,12 +128,13 @@
     <img class="spot-hero-image" src="../../assets/spotlight-page/spotlight-chef-recadrage.webp" alt="" fetchpriority="high">
     <div class="container spot-hero-inner">
       <div class="spot-hero-copy">
-        <p class="eyebrow">SPOTLIGHT · Tell us your story</p>
-        <h1 id="spot-title">Put a face on your restaurant.</h1>
-        <p class="spot-offer">Your profile, <strong class="spot-offer-accent">free with no commitment</strong>.</p>
-        <p>A listing tells people where to find you. A profile tells them who you are. In an interview, tell us how you got started, what drives you and the challenges you've overcome. We write your profile and publish it on your RestoEnLigne.com page, so people get to know the people behind the address.</p>
-        <p>Behind every great restaurant, there are people. We can't wait to meet you.</p>
-        <a class="btn orange" href="#participate">I want in !</a>
+        <p class="eyebrow">SPOTLIGHT · RESTAURANT STORIES</p>
+        <h1 id="spot-title">
+          A listing tells diners where you are.
+          <span class="spot-hero-title-accent">Your story draws them in from near and far.</span>
+        </h1>
+        <p class="spot-offer">Get your restaurant featured for free, with no commitment.</p>
+        <a class="btn orange" href="#participate">I want in</a>
       </div>
     </div>
   </section>

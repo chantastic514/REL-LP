@@ -12,6 +12,37 @@
   <script defer src="../../assets/spotlight-page/site.js?v=5.5.0"></script>
   <script defer src="../../assets/spotlight-page/spotlight.js?v=2"></script>
   <style>
+    .service-nav .spotlight-menu-link {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .35rem .55rem;
+    }
+    .spotlight-menu-badge {
+      padding: .15rem .48rem;
+      border-radius: 999px;
+      background: #f1e6f7;
+      color: #50216f;
+      font-size: .75rem;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+    .spot-hero-title-accent {
+      display: block;
+      text-wrap: balance;
+      color: #ffad8d;
+    }
+    @media (max-width: 840px) {
+      .spot-hero-image { height: clamp(145px, 42vw, 220px); }
+      .spot-hero-inner { padding-block: 1.5rem 2rem; }
+      .spot-hero .eyebrow { margin-bottom: .85rem; }
+      .spot-hero h1 {
+        font-size: clamp(2rem, 8vw, 3.1rem);
+        line-height: 1.05;
+        margin-bottom: 1rem;
+      }
+    }
+
     .spotlight-dialog {
       width: min(42rem, calc(100% - 2rem));
       max-height: calc(100dvh - 2rem);
@@ -70,9 +101,10 @@
   <div class="nav container">
     <a class="spot-brand" href="../"><img src="../../assets/spotlight-page/rel-brand.svg" alt="RestoEnLigne.com" width="239" height="33"></a>
     <nav aria-label="Navigation principale" class="links" id="navigation">
-<a class="spotlight-nav-link" href="./" aria-current="page">Portraits de restaurateurs</a>
 <a href="../#apropos">À propos</a>
-<details class="service-nav"><summary>Produits et services</summary><ul><li><a href="../site-web-restaurant/">Créer un site web</a></li>
+<details class="service-nav"><summary>Produits &amp; Services</summary><ul>
+<li><a class="spotlight-menu-link" href="./" aria-current="page"><span>Obtenez votre portrait</span> <span class="spotlight-menu-badge">Gratuit</span></a></li>
+<li><a href="../site-web-restaurant/">Créer un site web</a></li>
 <li><a href="../offres-emploi-restauration/">Publier des emplois</a></li>
 <li><a href="../inscrire-mon-restaurant/">Améliorer la visibilité en ligne</a></li>
 <li><a href="../commande-en-ligne-restaurant/">Activer les commandes en ligne</a></li>
@@ -96,11 +128,12 @@
     <div class="container spot-hero-inner">
       <div class="spot-hero-copy">
         <p class="eyebrow">SPOTLIGHT · PORTRAITS DE RESTAURATEURS</p>
-        <h1 id="spot-title">Donnez un visage à votre resto.</h1>
-        <p class="spot-offer">Votre portrait, <strong class="spot-offer-accent">gratuit et sans engagement</strong>.</p>
-        <p>Une fiche dit où vous trouver. Un portrait dit qui vous êtes. En entrevue, parlez-nous de vos débuts, de ce qui vous passionne et des défis que vous avez relevés. On écrit votre portrait et on le publie sur votre fiche RestoEnLigne.com, pour que les gens découvrent les personnes derrière l'adresse.</p>
-        <p>Derrière chaque bonne adresse, il y a des gens. On a hâte de vous connaître.</p>
-        <a class="btn orange" href="#participer">Je participe !</a>
+        <h1 id="spot-title">
+          Une fiche dit où vous trouver.
+          <span class="spot-hero-title-accent">Votre histoire donne envie d’y aller.</span>
+        </h1>
+        <p class="spot-offer">Obtenez votre portrait, gratuit et sans engagement.</p>
+        <a class="btn orange" href="#participer">Je participe</a>
       </div>
     </div>
   </section>

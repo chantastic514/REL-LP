@@ -75,6 +75,23 @@
     }
   ]
 }</script>
+<style>
+    .service-nav .spotlight-menu-link {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .35rem .55rem;
+    }
+    .spotlight-menu-badge {
+      padding: .15rem .48rem;
+      border-radius: 999px;
+      background: #f1e6f7;
+      color: #50216f;
+      font-size: .75rem;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -82,7 +99,9 @@
 <div class="nav container">
 <a aria-label="RestoEnLigne" class="logo" href="./">RESTO<span>enligne</span>.com</a>
 <nav aria-label="Main navigation" class="links" id="navigation">
-<details class="service-nav"><summary>Products &amp; Services</summary><ul><li><a href="./restaurant-website/">Create a website</a></li>
+<details class="service-nav"><summary>Products &amp; Services</summary><ul>
+<li><a class="spotlight-menu-link" href="./spotlight/"><span>Get featured</span> <span class="spotlight-menu-badge">Free</span></a></li>
+<li><a href="./restaurant-website/">Create a website</a></li>
 <li><a href="./restaurant-job-postings/">Post restaurant jobs</a></li>
 <li><a href="./list-my-restaurant/">Improve online visibility</a></li>
 <li><a href="./restaurant-online-ordering/">Enable online ordering</a></li>
